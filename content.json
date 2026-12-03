@@ -21,8 +21,8 @@
   },
   "accent": "#b52332",
   "photo": "./assets/portrait.png",
-  "email": "",
-  "whatsapp": "",
+  "email": "mohamedsabry2244@gmail.com",
+  "whatsapp": "+201003435819",
   "services": [
     {
       "ar": "تصميم وتطوير متاجر Shopify",
@@ -123,6 +123,13 @@
     "hero": true,
     "marquee": true,
     "themeToggle": true,
+    "introEnabled": true,
+    "introDuration": 4,
+    "defaultLanguage": "en",
+    "showScene": true,
+    "backgroundMotion": "aurora",
+    "backgroundIntensity": 65,
+    "backgroundSpeed": 0.8,
     "portraitMode": "cutout",
     "heroLeft": {
       "ar": "أصمم حضورًا رقميًا",
@@ -138,14 +145,7 @@
     "heroExtra": {
       "ar": "تصميم وتطوير متاجر إلكترونية بهوية مميزة.",
       "en": "E-commerce design & development with a distinctive identity."
-    },
-    "introDuration": 4,
-    "introEnabled": true,
-    "defaultLanguage": "en",
-    "showScene": true,
-    "backgroundMotion": "aurora",
-    "backgroundIntensity": 65,
-    "backgroundSpeed": 0.8
+    }
   },
   "sections": [
     {
@@ -157,6 +157,10 @@
         "en": "Who am I?"
       },
       "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "navTitle": {
         "ar": "",
         "en": ""
       }
@@ -216,7 +220,11 @@
           "value": "JS",
           "image": ""
         }
-      ]
+      ],
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "process",
@@ -273,7 +281,11 @@
             "en": "Review the browsing experience before launch."
           }
         }
-      ]
+      ],
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "brands",
@@ -305,7 +317,11 @@
           "image": "",
           "url": ""
         }
-      ]
+      ],
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "services",
@@ -319,7 +335,11 @@
         "ar": "حلول تصميم وتطوير تركز على التفاصيل.",
         "en": "Design and development, with attention to detail."
       },
-      "columns": 4
+      "columns": 4,
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "clients",
@@ -335,7 +355,11 @@
         "en": ""
       },
       "columns": 5,
-      "items": []
+      "items": [],
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "metrics",
@@ -350,7 +374,11 @@
         "ar": "",
         "en": ""
       },
-      "columns": 3
+      "columns": 3,
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "work",
@@ -364,7 +392,11 @@
         "ar": "أفكار تتحول إلى تجارب رقمية.",
         "en": "Ideas turned into digital experiences."
       },
-      "columns": 2
+      "columns": 2,
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "reviews",
@@ -379,7 +411,11 @@
         "ar": "",
         "en": ""
       },
-      "items": []
+      "items": [],
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
     },
     {
       "id": "contact",
@@ -392,6 +428,10 @@
       "subtitle": {
         "ar": "احكي لي عن مشروعك واختار طريقة التواصل المناسبة.",
         "en": "Tell me about your project and choose how to get in touch."
+      },
+      "navTitle": {
+        "ar": "",
+        "en": ""
       }
     }
   ],
