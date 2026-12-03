@@ -1,0 +1,75 @@
+{
+  "name": {
+    "ar": "محمد صبري",
+    "en": "Mohamed Sabry"
+  },
+  "role": {
+    "ar": "مصمم ومطور متاجر إلكترونية",
+    "en": "E-commerce designer & developer"
+  },
+  "headline": {
+    "ar": "أصمم متاجر تستحق أن تُرى.",
+    "en": "Digital stores worth discovering."
+  },
+  "bio": {
+    "ar": "أعمل على تحويل أفكار العلامات التجارية إلى تجارب تسوق رقمية تجمع بين الهوية البصرية والتطوير وتجربة المستخدم.",
+    "en": "I turn brand ideas into digital shopping experiences that combine visual identity, storefront development and user experience."
+  },
+  "about": {
+    "ar": "أهتم بتفاصيل رحلة العميل، من أول انطباع عن المتجر إلى اختيار المنتج وإتمام الطلب. أعمل على Shopify وEasy Orders مع تخصيص الواجهات لتناسب طبيعة كل علامة تجارية.",
+    "en": "I focus on the customer journey, from the first impression to product discovery and checkout. I work with Shopify and Easy Orders, tailoring each storefront to its brand."
+  },
+  "accent": "#c7fa78",
+  "photo": "",
+  "email": "",
+  "whatsapp": "",
+  "github": "https://github.com/mhmdn0n52-eng",
+  "services": [
+    {
+      "ar": "تصميم وتطوير متاجر Shopify",
+      "en": "Shopify storefront development"
+    },
+    {
+      "ar": "تصميم متاجر Easy Orders",
+      "en": "Easy Orders storefront design"
+    },
+    {
+      "ar": "تصميم الهوية وتجربة المستخدم",
+      "en": "Visual identity & user experience"
+    },
+    {
+      "ar": "تخصيص الواجهات وتحسين تجربة الشراء",
+      "en": "Storefront customization"
+    }
+  ],
+  "projects": [
+    {
+      "title": {
+        "ar": "متجر عطور فاخرة",
+        "en": "Luxury fragrance storefront"
+      },
+      "description": {
+        "ar": "تصميم واجهة عطور ثنائية اللغة مع أقسام للعلامات التجارية وبطاقات المنتجات وتجربة سلة مخصصة.",
+        "en": "Bilingual fragrance storefront with brand discovery, product cards and a customized cart experience."
+      },
+      "category": "Shopify / UI",
+      "image": "",
+      "url": "",
+      "style": "fragrance"
+    },
+    {
+      "title": {
+        "ar": "المعتصم بالله",
+        "en": "Al Moatasem Bellah"
+      },
+      "description": {
+        "ar": "تصميم متجر للدهانات والديكورات والأدوات مع تنظيم الأقسام وتجربة تسوق متجاوبة.",
+        "en": "A responsive paints, decor and hardware storefront with organized product categories."
+      },
+      "category": "Easy Orders / UI",
+      "image": "",
+      "url": "",
+      "style": "hardware"
+    }
+  ]
+}
