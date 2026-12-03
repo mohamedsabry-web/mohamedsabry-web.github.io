@@ -19,11 +19,10 @@
     "ar": "أهتم بتفاصيل رحلة العميل، من أول انطباع عن المتجر إلى اختيار المنتج وإتمام الطلب. أعمل على Shopify وEasy Orders مع تخصيص الواجهات لتناسب طبيعة كل علامة تجارية.",
     "en": "I focus on the customer journey, from the first impression to product discovery and checkout. I work with Shopify and Easy Orders, tailoring each storefront to its brand."
   },
-  "accent": "#c7fa78",
+  "accent": "#a9a0ff",
   "photo": "",
   "email": "",
   "whatsapp": "",
-  "github": "https://github.com/mhmdn0n52-eng",
   "services": [
     {
       "ar": "تصميم وتطوير متاجر Shopify",
@@ -70,6 +69,86 @@
       "image": "",
       "url": "",
       "style": "hardware"
+    }
+  ],
+  "socials": {
+    "instagram": "",
+    "facebook": "",
+    "linkedin": "",
+    "behance": "",
+    "tiktok": ""
+  },
+  "design": {
+    "background": "#090b15",
+    "surface": "#111526",
+    "text": "#f5f4ff",
+    "muted": "#a9aec7",
+    "accent": "#a9a0ff",
+    "secondary": "#53e5ff",
+    "font": "system",
+    "width": 1320,
+    "spacing": 100,
+    "radius": 24,
+    "headline": 100,
+    "motion": true,
+    "speed": 1,
+    "shape": "knot",
+    "stars": true
+  },
+  "sections": [
+    {
+      "id": "work",
+      "type": "work",
+      "enabled": true,
+      "title": {
+        "ar": "أعمال مختارة",
+        "en": "Selected work"
+      },
+      "subtitle": {
+        "ar": "أفكار تتحول إلى تجارب رقمية.",
+        "en": "Ideas turned into digital experiences."
+      },
+      "columns": 2
+    },
+    {
+      "id": "services",
+      "type": "services",
+      "enabled": true,
+      "title": {
+        "ar": "من الفكرة إلى التجربة",
+        "en": "From idea to experience"
+      },
+      "subtitle": {
+        "ar": "حلول تصميم وتطوير تركز على التفاصيل.",
+        "en": "Design and development, with attention to detail."
+      },
+      "columns": 2
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "enabled": true,
+      "title": {
+        "ar": "خلف التصميم",
+        "en": "Behind the design"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "enabled": true,
+      "title": {
+        "ar": "خلّينا نبدأ مشروعك.",
+        "en": "Let's build something."
+      },
+      "subtitle": {
+        "ar": "تواصل لمناقشة فكرتك القادمة.",
+        "en": "Get in touch to discuss your next project."
+      }
     }
   ]
 }
