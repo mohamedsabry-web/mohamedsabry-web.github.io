@@ -1,9 +1,15 @@
-# Mohamed Sabry — Portfolio & owner dashboard
+# Mohamed Sabry — Creative Portfolio & Studio CMS
 
-- Site: https://mhmdn0n52-eng.github.io/
-- Owner dashboard: https://mhmdn0n52-eng.github.io/admin.html
-- Enable GitHub Pages under Settings → Pages → Deploy from a branch → main → /(root).
-- `content.json` contains all editable bilingual content, projects, services, accent color, contact links and images. The mockup images are illustrative, not actual screenshots.
-- For publishing from the dashboard, create a short-lived fine-grained GitHub personal access token limited to this repository with Contents: Read and write. Enter it only on the official HTTPS dashboard. Never send the token in chat, store it in a file, or commit it. The dashboard keeps it in page memory only; logout clears it. No third-party scripts are loaded by the dashboard.
-- The dashboard also supports local editing and JSON export without a token; this mode does not publish. Upload an exported JSON file via GitHub's editor if needed.
-- GitHub Pages is static hosting; the dashboard interface is public but writes require GitHub authorization. All published content and images are public. No separate server authentication, analytics, or database is included.
+Public site: https://mhmdn0n52-eng.github.io/
+Owner dashboard: https://mhmdn0n52-eng.github.io/admin.html
+
+Enable GitHub Pages under Settings → Pages → Deploy from a branch → main → /(root).
+
+## Features
+- Four real-time projected 3D particle geometries, responsive layout, motion and reduced-motion support.
+- Visual section builder: add, duplicate, reorder, remove and hide sections; edit bilingual headings, layout and backgrounds; cards, text, gallery, stats, CTA, projects, services, about, contact.
+- Change colors, typography, spacing, radius, width and motion settings. Preview desktop and mobile drafts without publishing.
+- Public website does not link to GitHub. Contact details and actual project images are optional and require owner input; sample project graphics are labeled concept mockups.
+
+## Publish securely
+Create a short-lived fine-grained GitHub token limited to this repository with Contents: Read and write. Enter it only on your official HTTPS admin page. Never share it in chat or commit it. The token remains in page memory until logout or closing the page. The dashboard is a static interface; only GitHub-authorized users can save changes. Published content is public. Images can be compressed and embedded within a 700 KB total JSON size limit, or linked via HTTPS. No backend or arbitrary HTML editor is included.
