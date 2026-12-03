@@ -26,19 +26,43 @@
   "services": [
     {
       "ar": "تصميم وتطوير متاجر Shopify",
-      "en": "Shopify storefront development"
+      "en": "Shopify storefront development",
+      "description": {
+        "ar": "واجهات متاجر مخصصة، صفحات المنتجات وتجربة شراء متجاوبة.",
+        "en": "Custom storefronts, product pages and responsive shopping experiences."
+      },
+      "image": "",
+      "art": "SHOPIFY"
     },
     {
       "ar": "تصميم متاجر Easy Orders",
-      "en": "Easy Orders storefront design"
+      "en": "Easy Orders storefront design",
+      "description": {
+        "ar": "تصميم أقسام المتجر وتنظيم المنتجات وتحسين تجربة التصفح.",
+        "en": "Store sections, product organization and browsing experience."
+      },
+      "image": "",
+      "art": "EASY ORDERS"
     },
     {
       "ar": "تصميم الهوية وتجربة المستخدم",
-      "en": "Visual identity & user experience"
+      "en": "Visual identity & user experience",
+      "description": {
+        "ar": "اتجاه بصري متناسق وتجربة مستخدم تناسب العلامة التجارية.",
+        "en": "A coherent visual direction and user experience aligned with your brand."
+      },
+      "image": "",
+      "art": "BRAND / UI"
     },
     {
       "ar": "تخصيص الواجهات وتحسين تجربة الشراء",
-      "en": "Storefront customization"
+      "en": "Storefront customization",
+      "description": {
+        "ar": "أقسام مخصصة وحركات مدروسة وتطوير الواجهات.",
+        "en": "Custom sections, considered animation and storefront development."
+      },
+      "image": "",
+      "art": "WEB / DEV"
     }
   ],
   "projects": [
@@ -86,7 +110,7 @@
     "accent": "#b52332",
     "secondary": "#ef8c84",
     "font": "serif",
-    "width": 1180,
+    "width": 1260,
     "spacing": 76,
     "radius": 18,
     "headline": 155,
@@ -99,12 +123,19 @@
     "themeToggle": true,
     "portraitMode": "cutout",
     "heroLeft": {
-      "ar": "أصنع حضورًا رقميًا",
-      "en": "I design digital experiences"
+      "ar": "أصمم تجارب رقمية",
+      "en": "I design digital experiences."
     },
     "heroRight": {
-      "ar": "يجعل علامتك التجارية تبرز.",
-      "en": "That make your brand stand out."
+      "ar": "تصميم يُرى. تجربة تُحس.",
+      "en": "Design that makes an impact."
+    },
+    "ribbon": "SHOPIFY • EASY ORDERS • VISUAL IDENTITY • E-COMMERCE • CREATIVE DEVELOPMENT",
+    "navCompact": true,
+    "footer": true,
+    "heroExtra": {
+      "ar": "أحوّل أفكارك إلى متاجر إلكترونية بهوية مميزة وتجربة تسوق متكاملة.",
+      "en": "Turning your ideas into distinctive stores and thoughtful shopping experiences."
     }
   },
   "sections": [
@@ -120,6 +151,63 @@
         "ar": "",
         "en": ""
       }
+    },
+    {
+      "id": "tools",
+      "type": "tools",
+      "enabled": true,
+      "nav": false,
+      "title": {
+        "ar": "الأدوات التي أعمل بها",
+        "en": "Tools I work with"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "columns": 5,
+      "items": [
+        {
+          "title": {
+            "ar": "Shopify",
+            "en": "Shopify"
+          },
+          "value": "S",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "Easy Orders",
+            "en": "Easy Orders"
+          },
+          "value": "EO",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "Liquid",
+            "en": "Liquid"
+          },
+          "value": "LQ",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "HTML & CSS",
+            "en": "HTML & CSS"
+          },
+          "value": "<>",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "JavaScript",
+            "en": "JavaScript"
+          },
+          "value": "JS",
+          "image": ""
+        }
+      ]
     },
     {
       "id": "process",
@@ -179,6 +267,38 @@
       ]
     },
     {
+      "id": "brands",
+      "type": "brands",
+      "enabled": true,
+      "nav": false,
+      "title": {
+        "ar": "مشاريع وعلامات عملت عليها",
+        "en": "Projects & brands"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "ar": "متجر عطور فاخرة",
+            "en": "Luxury fragrance storefront"
+          },
+          "image": "",
+          "url": ""
+        },
+        {
+          "title": {
+            "ar": "المعتصم بالله",
+            "en": "Al Moatasem Bellah"
+          },
+          "image": "",
+          "url": ""
+        }
+      ]
+    },
+    {
       "id": "services",
       "type": "services",
       "enabled": true,
@@ -191,6 +311,37 @@
         "en": "Design and development, with attention to detail."
       },
       "columns": 4
+    },
+    {
+      "id": "clients",
+      "type": "clients",
+      "enabled": false,
+      "nav": true,
+      "title": {
+        "ar": "العملاء",
+        "en": "Clients"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "columns": 5,
+      "items": []
+    },
+    {
+      "id": "metrics",
+      "type": "metrics",
+      "enabled": true,
+      "nav": false,
+      "title": {
+        "ar": "بالأرقام",
+        "en": "In numbers"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "columns": 3
     },
     {
       "id": "work",
@@ -207,18 +358,44 @@
       "columns": 2
     },
     {
+      "id": "reviews",
+      "type": "reviews",
+      "enabled": false,
+      "nav": false,
+      "title": {
+        "ar": "ماذا يقول العملاء عني؟",
+        "en": "What they say about me"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "items": []
+    },
+    {
       "id": "contact",
       "type": "contact",
       "enabled": true,
       "title": {
-        "ar": "خلّينا نبدأ مشروعك.",
-        "en": "Let's build something."
+        "ar": "تواصل معي",
+        "en": "Contact me"
       },
       "subtitle": {
-        "ar": "تواصل لمناقشة فكرتك القادمة.",
-        "en": "Get in touch to discuss your next project."
+        "ar": "احكي لي عن مشروعك واختار طريقة التواصل المناسبة.",
+        "en": "Tell me about your project and choose how to get in touch."
       }
     }
   ],
-  "cv": ""
+  "cv": "",
+  "logo": "",
+  "footer": {
+    "title": {
+      "ar": "خلّينا نبني حاجة مختلفة.",
+      "en": "Let's build something different."
+    },
+    "subtitle": {
+      "ar": "عندك مشروع أو فكرة؟ يسعدني أعرف تفاصيلها.",
+      "en": "Have a project or an idea? I'd love to hear about it."
+    }
+  }
 }
