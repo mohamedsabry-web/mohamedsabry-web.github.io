@@ -1,0 +1,70 @@
+
+/* V7 - art-directed editorial system. All illustrations are scalable vectors. */
+:root{--ambient-strength:.65;--ambient-period:30s;--paper:#f5efe8;--wine:#b52332;--px:0px;--py:0px}
+html{background:var(--bg);scroll-padding-top:82px}
+body{overflow-x:clip}
+.ambient{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;opacity:var(--ambient-strength)}
+.ambient i,.hero-atmosphere i{position:absolute;display:block;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 23%,transparent),transparent 68%);will-change:transform;animation:ambientDrift var(--ambient-period) ease-in-out infinite alternate}
+.ambient i:nth-child(1){width:65vw;top:-18vw;left:-20vw}
+.ambient i:nth-child(2){width:60vw;bottom:-26vw;right:-17vw;background:radial-gradient(circle,color-mix(in srgb,var(--secondary) 40%,transparent),transparent 70%);animation-delay:-9s}
+.ambient i:nth-child(3){width:45vw;top:38%;left:45%;opacity:.55;animation-delay:-17s}
+.ambient-lines{position:absolute;inset:0;width:100%;height:100%;color:var(--accent);opacity:.10;animation:lineDrift var(--ambient-period) ease-in-out infinite alternate;transform-origin:center}
+.hero{background:linear-gradient(120deg,color-mix(in srgb,var(--bg) 85%,var(--secondary)),var(--bg) 55%,color-mix(in srgb,var(--bg) 65%,var(--accent)));isolation:isolate}
+.dark .hero{background:linear-gradient(120deg,#351c20,var(--bg) 65%,#4a2329)}
+.hero-atmosphere{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;opacity:var(--ambient-strength)}
+.hero-atmosphere i:nth-child(1){width:72vw;left:-30vw;top:-38vw;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 72%,transparent),transparent 66%)}
+.hero-atmosphere i:nth-child(2){width:65vw;right:-30vw;bottom:-37vw;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 54%,transparent),transparent 70%);animation-delay:-13s}
+.hero-atmosphere i:nth-child(3){width:60vw;left:24%;top:18%;background:radial-gradient(circle,color-mix(in srgb,var(--secondary) 35%,transparent),transparent 68%);animation-delay:-6s}
+.hero-orbit{position:absolute;left:50%;top:53%;width:min(61vw,790px);height:min(35vw,390px);border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);border-radius:50%;transform:translate(-50%,-50%) rotate(-16deg);animation:orbitDrift calc(var(--ambient-period) * .7) ease-in-out infinite alternate}
+.hero-orbit.orbit-two{width:min(70vw,900px);height:min(44vw,470px);transform:translate(-50%,-50%) rotate(18deg);animation-direction:alternate-reverse;opacity:.65}
+body[data-ambient="lines"] .ambient i,body[data-ambient="lines"] .hero-atmosphere i{display:none}
+body[data-ambient="off"] .ambient,body[data-ambient="off"] .hero-atmosphere{display:none}
+@keyframes ambientDrift{0%{transform:translate3d(-3%,-2%,0) scale(.94)}100%{transform:translate3d(13%,8%,0) scale(1.22)}}
+@keyframes lineDrift{0%{transform:translate3d(-3%,2%,0) rotate(-4deg) scale(1.08)}100%{transform:translate3d(4%,-3%,0) rotate(6deg) scale(1.15)}}
+@keyframes orbitDrift{from{transform:translate(-50%,-50%) rotate(-18deg) scale(.96)}to{transform:translate(-50%,-50%) rotate(12deg) scale(1.08)}}
+body.no-motion .ambient *,body.no-motion .hero-atmosphere *{animation:none!important}
+.header nav{max-width:1040px;gap:10px}.brand,.navlinks,.controls{box-shadow:0 4px 24px #30161908}
+.hero-name{font-family:Georgia,'Times New Roman',serif;font-weight:700;letter-spacing:-.078em;text-wrap:balance}
+.hero-copy h1,.hero-right h2{font-size:clamp(20px,2.25vw,35px);line-height:1.12;letter-spacing:-.048em;text-wrap:balance}
+.hero .intro,.hero-right p{font-family:system-ui,Arial,sans-serif;font-size:13px;line-height:1.7;max-width:255px}
+.hero .eyebrow{font-size:11px;font-weight:650;line-height:1.5;letter-spacing:0}
+.hero .art img{image-rendering:auto;object-fit:contain;filter:drop-shadow(0 15px 22px #49202122);height:100%;width:100%;max-width:none;object-position:center bottom}
+.hero .art #scene{opacity:.23}
+.hero .art.round img{image-rendering:auto;object-fit:cover;object-position:50% 20%}
+.hero-tape{opacity:.96;box-shadow:0 4px 15px #63272b22}.hero-tape .marquee{font-weight:800;letter-spacing:.04em}
+.strip{box-shadow:none;font-size:17px;padding:13px 0}
+main.wrap>#sections{width:min(91%,1100px)}
+.sectionhead h2{letter-spacing:-.05em;line-height:1.06}.sectionhead .eyebrow{font-style:normal;letter-spacing:.08em;font-size:10px;font-weight:750}
+.sectionhead .sub{font-family:system-ui,Arial,sans-serif;font-size:14px}
+.aboutcontent{grid-template-columns:minmax(210px,.7fr) 1.3fr;gap:42px}
+.aboutportrait{background:radial-gradient(ellipse at 50% 48%,color-mix(in srgb,var(--accent) 70%,var(--secondary)),var(--accent));box-shadow:0 8px 30px color-mix(in srgb,var(--accent) 12%,transparent);max-width:285px;border:5px solid var(--bg);outline:1px solid color-mix(in srgb,var(--accent) 25%,transparent)}
+.aboutportrait img{object-fit:cover;object-position:50% 16%;width:100%;height:100%;image-rendering:auto;transform:scale(1.02)}
+.aboutcopy{padding:clamp(20px,3vw,37px);background:color-mix(in srgb,var(--bg) 85%,white);border:1px solid var(--line);box-shadow:0 8px 30px #30141404}
+.aboutcopy .prose{font-family:system-ui,Arial,sans-serif;font-size:15px;line-height:1.8}
+.service,.projectgallery .tile{overflow:hidden;background:color-mix(in srgb,var(--bg) 76%,var(--panel));border:1px solid color-mix(in srgb,var(--accent) 15%,transparent);box-shadow:0 8px 26px #38151908;transition:box-shadow .3s,border-color .3s,transform .3s}
+.service:hover,.projectgallery .tile:hover{box-shadow:0 18px 45px #3815191b;border-color:color-mix(in srgb,var(--accent) 43%,transparent)}
+.service .serviceart.has-art{background:var(--panel);aspect-ratio:4/3;isolation:auto}
+.service .serviceart.has-art:before,.service .serviceart.has-art:after{display:none}
+.service .serviceart.has-art img{object-fit:cover;width:100%;height:100%;display:block;transition:transform .55s cubic-bezier(.2,.75,.2,1)}
+.service:hover .serviceart img,.projectgallery .tile:hover .visual img{transform:scale(1.035)}
+.service>b{font-family:system-ui,Arial,sans-serif;font-size:16px;line-height:1.35;font-weight:750;letter-spacing:-.025em}
+.servicedesc{font-family:system-ui,Arial,sans-serif;font-size:12.5px;line-height:1.65}
+.service>span{font-size:10px;letter-spacing:.12em}
+.projectgallery .visual{aspect-ratio:1100/790;background:var(--panel)}
+.projectgallery .visual img{display:block;object-fit:cover;width:100%;height:100%;image-rendering:auto}
+.projectgallery .details{padding:18px 21px 23px}
+.projectgallery .details h3{font-size:24px}
+.projectgallery .details p{font-family:system-ui,Arial,sans-serif;font-size:13px;line-height:1.7}
+.projectgallery .tag{font-size:10px;letter-spacing:.08em}
+.projectgallery .visual small{z-index:2;background:#2d191bdc;letter-spacing:.04em;font-family:system-ui;font-size:10px}
+.toolcard{background:color-mix(in srgb,var(--bg) 82%,var(--panel));min-height:122px;border-color:color-mix(in srgb,var(--accent) 13%,transparent);transition:transform .3s,border-color .3s}
+.toolcard:hover{transform:translateY(-4px);border-color:var(--accent)}
+.toolcard .toolmark{border:1px solid color-mix(in srgb,var(--accent) 20%,transparent);border-radius:12px;width:53px;height:53px;font-size:22px}
+.stat{border-color:color-mix(in srgb,var(--accent) 16%,transparent);background:color-mix(in srgb,var(--bg) 80%,var(--panel))}
+.contactform,.contactinfo{background:color-mix(in srgb,var(--bg) 80%,var(--panel));border-color:color-mix(in srgb,var(--accent) 15%,transparent)}
+.dark .aboutcopy,.dark .service,.dark .projectgallery .tile,.dark .toolcard,.dark .stat,.dark .contactform,.dark .contactinfo{background:var(--panel)}
+.footerShell{box-shadow:4px 5px 0 var(--ink);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+@media(min-width:900px){.hero{height:clamp(515px,45vw,680px);padding-top:100px;grid-template-columns:1fr 1.4fr 1fr;gap:0 22px}.hero-name{font-size:clamp(64px,10.4vw,var(--h1))}.hero .art{height:calc(100% + 52px);margin-top:-52px}.hero .art img{width:116%;height:100%;max-width:none}.hero-copy,.hero-right{padding-bottom:26px}.hero-tape{bottom:12%}.hero .art.round img{width:76%;height:76%}}
+@media(max-width:899px){.hero{padding:28px 5vw 25px;gap:12px;min-height:0}.hero .art{height:clamp(240px,62vw,390px);width:min(100%,430px);max-width:none;margin:-9px auto -14px}.hero .art img{width:100%;height:100%;max-width:none}.hero .hero-name{font-size:clamp(44px,11.5vw,94px);line-height:.95;letter-spacing:-.065em}.hero-copy h1,.hero-right h2{font-size:clamp(17px,4.4vw,28px)}.hero .intro,.hero-right p{font-size:11.5px;line-height:1.65}.hero-tape{bottom:38%;padding:7px 0}.hero-orbit{width:98vw;height:50vw}.hero-orbit.orbit-two{width:110vw;height:66vw}.aboutcontent{grid-template-columns:1fr;gap:20px}.aboutportrait{max-width:220px}.toolcard{min-height:99px}.toolcard .toolmark{width:43px;height:43px;font-size:18px}.service>b{font-size:14px;padding-inline:12px}.servicedesc{font-size:11.5px;padding-inline:12px}.projectgallery .details{padding:15px}.projectgallery .details h3{font-size:20px}.sectionhead h2{font-size:clamp(28px,8vw,48px)}main.wrap>#sections{width:100%}}
+@media(max-width:430px){.hero .art{height:clamp(218px,65vw,285px)}.hero-copy,.hero-right{padding:0}.hero .hero-name{font-size:clamp(43px,12vw,56px)}.hero .hero-copy h1,.hero .hero-right h2{font-size:18px}.hero .eyebrow{font-size:10px}.hero-tape{bottom:40%}.hero .intro,.hero-right p{font-size:11px}.hero .btn{font-size:10px;padding:8px 11px}.strip{font-size:13px}.serviceart.has-art{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.ambient *,.hero-atmosphere *{animation:none!important;will-change:auto}.service:hover .serviceart img,.projectgallery .tile:hover .visual img{transform:none}}
