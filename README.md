@@ -1,7 +1,7 @@
 # Mohamed Sabry — Creative Portfolio & Studio CMS
 
-Public site: https://mhmdn0n52-eng.github.io/
-Owner dashboard: https://mhmdn0n52-eng.github.io/admin.html
+Public site: https://mohamedsabry-web.github.io/
+Owner dashboard: https://mohamedsabry-web.github.io/admin.html
 
 Enable GitHub Pages under Settings → Pages → Deploy from a branch → main → /(root).
 
