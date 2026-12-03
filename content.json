@@ -19,7 +19,7 @@
     "ar": "أهتم بتفاصيل رحلة العميل، من أول انطباع عن المتجر إلى اختيار المنتج وإتمام الطلب. أعمل على Shopify وEasy Orders مع تخصيص الواجهات لتناسب طبيعة كل علامة تجارية.",
     "en": "I focus on the customer journey, from the first impression to product discovery and checkout. I work with Shopify and Easy Orders, tailoring each storefront to its brand."
   },
-  "accent": "#a9a0ff",
+  "accent": "#b52332",
   "photo": "",
   "email": "",
   "whatsapp": "",
@@ -79,63 +79,132 @@
     "tiktok": ""
   },
   "design": {
-    "background": "#090b15",
-    "surface": "#111526",
-    "text": "#f5f4ff",
-    "muted": "#a9aec7",
-    "accent": "#a9a0ff",
-    "secondary": "#53e5ff",
-    "font": "system",
-    "width": 1320,
-    "spacing": 100,
-    "radius": 24,
-    "headline": 100,
+    "background": "#f5efe8",
+    "surface": "#eee3d9",
+    "text": "#261414",
+    "muted": "#735956",
+    "accent": "#b52332",
+    "secondary": "#ef8c84",
+    "font": "serif",
+    "width": 1180,
+    "spacing": 76,
+    "radius": 18,
+    "headline": 155,
     "motion": true,
-    "speed": 1,
-    "shape": "knot",
-    "stars": true
+    "speed": 0.65,
+    "shape": "sphere",
+    "stars": false,
+    "hero": true,
+    "marquee": true,
+    "themeToggle": true,
+    "portraitMode": "cutout",
+    "heroLeft": {
+      "ar": "أصنع حضورًا رقميًا",
+      "en": "I design digital experiences"
+    },
+    "heroRight": {
+      "ar": "يجعل علامتك التجارية تبرز.",
+      "en": "That make your brand stand out."
+    }
   },
   "sections": [
     {
-      "id": "work",
-      "type": "work",
+      "id": "about",
+      "type": "about",
       "enabled": true,
       "title": {
-        "ar": "أعمال مختارة",
-        "en": "Selected work"
+        "ar": "من أنا؟",
+        "en": "Who am I?"
       },
       "subtitle": {
-        "ar": "أفكار تتحول إلى تجارب رقمية.",
-        "en": "Ideas turned into digital experiences."
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "process",
+      "type": "cards",
+      "enabled": true,
+      "nav": false,
+      "title": {
+        "ar": "لماذا تعمل معي؟",
+        "en": "Why work with me?"
       },
-      "columns": 2
+      "subtitle": {
+        "ar": "طريقة عملي من الفكرة وحتى إطلاق المتجر.",
+        "en": "My approach, from the initial idea to storefront launch."
+      },
+      "columns": 1,
+      "items": [
+        {
+          "title": {
+            "ar": "فهم العلامة التجارية",
+            "en": "Understand your brand"
+          },
+          "description": {
+            "ar": "تحديد الهوية والجمهور والهدف من المتجر.",
+            "en": "Define the brand, audience and purpose of the storefront."
+          }
+        },
+        {
+          "title": {
+            "ar": "تصميم تجربة متكاملة",
+            "en": "Design the experience"
+          },
+          "description": {
+            "ar": "تصميم الواجهة وتنظيم رحلة العميل وتفاصيل عرض المنتجات.",
+            "en": "Plan the storefront, customer journey and product presentation."
+          }
+        },
+        {
+          "title": {
+            "ar": "التطوير والتخصيص",
+            "en": "Develop and customize"
+          },
+          "description": {
+            "ar": "تنفيذ التصميم بما يناسب المنصة والأجهزة المختلفة.",
+            "en": "Implement the design for the chosen platform and screen sizes."
+          }
+        },
+        {
+          "title": {
+            "ar": "المراجعة والإطلاق",
+            "en": "Review and launch"
+          },
+          "description": {
+            "ar": "مراجعة تجربة التصفح قبل نشر المتجر.",
+            "en": "Review the browsing experience before launch."
+          }
+        }
+      ]
     },
     {
       "id": "services",
       "type": "services",
       "enabled": true,
       "title": {
-        "ar": "من الفكرة إلى التجربة",
-        "en": "From idea to experience"
+        "ar": "خدماتي",
+        "en": "My services"
       },
       "subtitle": {
         "ar": "حلول تصميم وتطوير تركز على التفاصيل.",
         "en": "Design and development, with attention to detail."
       },
-      "columns": 2
+      "columns": 4
     },
     {
-      "id": "about",
-      "type": "about",
+      "id": "work",
+      "type": "work",
       "enabled": true,
       "title": {
-        "ar": "خلف التصميم",
-        "en": "Behind the design"
+        "ar": "أعمالي",
+        "en": "My work"
       },
       "subtitle": {
-        "ar": "",
-        "en": ""
-      }
+        "ar": "أفكار تتحول إلى تجارب رقمية.",
+        "en": "Ideas turned into digital experiences."
+      },
+      "columns": 2
     },
     {
       "id": "contact",
@@ -150,5 +219,6 @@
         "en": "Get in touch to discuss your next project."
       }
     }
-  ]
+  ],
+  "cv": ""
 }
