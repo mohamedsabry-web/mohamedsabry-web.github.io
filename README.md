@@ -1,12 +1,9 @@
-# Mohamed Sabry — Portfolio
+# Mohamed Sabry — Portfolio & owner dashboard
 
-A standalone bilingual static portfolio. Open index.html in a browser. No dependencies or build process.
-
-## GitHub Pages
-1. Create a public repository named `mhmdn0n52-eng.github.io`.
-2. Upload `index.html` to the root of the main branch.
-3. Go to Settings → Pages → Deploy from a branch → main → /(root) → Save.
-4. Check the published link in Settings → Pages.
-
-## Before publishing
-Review the name, services, and skill claims. The project artwork is an illustrative concept, not an actual screenshot. Replace with authorized project screenshots and confirmed links. Add a public business email or WhatsApp link only if desired. The current contact link is GitHub.
+- Site: https://mhmdn0n52-eng.github.io/
+- Owner dashboard: https://mhmdn0n52-eng.github.io/admin.html
+- Enable GitHub Pages under Settings → Pages → Deploy from a branch → main → /(root).
+- `content.json` contains all editable bilingual content, projects, services, accent color, contact links and images. The mockup images are illustrative, not actual screenshots.
+- For publishing from the dashboard, create a short-lived fine-grained GitHub personal access token limited to this repository with Contents: Read and write. Enter it only on the official HTTPS dashboard. Never send the token in chat, store it in a file, or commit it. The dashboard keeps it in page memory only; logout clears it. No third-party scripts are loaded by the dashboard.
+- The dashboard also supports local editing and JSON export without a token; this mode does not publish. Upload an exported JSON file via GitHub's editor if needed.
+- GitHub Pages is static hosting; the dashboard interface is public but writes require GitHub authorization. All published content and images are public. No separate server authentication, analytics, or database is included.
