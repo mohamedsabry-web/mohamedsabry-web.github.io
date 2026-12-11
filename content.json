@@ -20,7 +20,7 @@
     "en": "I focus on the customer journey, from the first impression to product discovery and checkout. I work with Shopify and Easy Orders, tailoring each storefront to its brand."
   },
   "accent": "#b52332",
-  "photo": "./assets/portrait.png",
+  "photo": "./assets/portrait-900.webp",
   "email": "mohamedsabry2244@gmail.com",
   "whatsapp": "+201003435819",
   "services": [
@@ -105,12 +105,12 @@
     "tiktok": "https://www.tiktok.com/@mohamed_sabry92?is_from_webapp=1&sender_device=pc"
   },
   "design": {
-    "background": "#f5efe8",
-    "surface": "#efe6dc",
-    "text": "#271311",
-    "muted": "#705651",
-    "accent": "#b52332",
-    "secondary": "#e8a39b",
+    "background": "#191b19",
+    "surface": "#242723",
+    "text": "#f4f1e8",
+    "muted": "#c1c3b8",
+    "accent": "#c1df94",
+    "secondary": "#a2af92",
     "font": "serif",
     "width": 1260,
     "spacing": 76,
@@ -121,7 +121,7 @@
     "shape": "sphere",
     "stars": false,
     "hero": true,
-    "marquee": true,
+    "marquee": false,
     "themeToggle": true,
     "introEnabled": true,
     "introDuration": 4,
@@ -149,6 +149,24 @@
   },
   "sections": [
     {
+      "id": "work",
+      "type": "work",
+      "enabled": true,
+      "title": {
+        "ar": "أعمالي",
+        "en": "My work"
+      },
+      "subtitle": {
+        "ar": "أفكار تتحول إلى تجارب رقمية.",
+        "en": "Ideas turned into digital experiences."
+      },
+      "columns": 2,
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
       "id": "about",
       "type": "about",
       "enabled": true,
@@ -160,6 +178,24 @@
         "ar": "",
         "en": ""
       },
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "services",
+      "type": "services",
+      "enabled": true,
+      "title": {
+        "ar": "خدماتي",
+        "en": "My services"
+      },
+      "subtitle": {
+        "ar": "حلول تصميم وتطوير تركز على التفاصيل.",
+        "en": "Design and development, with attention to detail."
+      },
+      "columns": 4,
       "navTitle": {
         "ar": "",
         "en": ""
@@ -290,7 +326,7 @@
     {
       "id": "brands",
       "type": "brands",
-      "enabled": true,
+      "enabled": false,
       "nav": false,
       "title": {
         "ar": "مشاريع وعلامات عملت عليها",
@@ -324,24 +360,6 @@
       }
     },
     {
-      "id": "services",
-      "type": "services",
-      "enabled": true,
-      "title": {
-        "ar": "خدماتي",
-        "en": "My services"
-      },
-      "subtitle": {
-        "ar": "حلول تصميم وتطوير تركز على التفاصيل.",
-        "en": "Design and development, with attention to detail."
-      },
-      "columns": 4,
-      "navTitle": {
-        "ar": "",
-        "en": ""
-      }
-    },
-    {
       "id": "clients",
       "type": "clients",
       "enabled": false,
@@ -364,7 +382,7 @@
     {
       "id": "metrics",
       "type": "metrics",
-      "enabled": true,
+      "enabled": false,
       "nav": false,
       "title": {
         "ar": "بالأرقام",
@@ -375,24 +393,6 @@
         "en": ""
       },
       "columns": 3,
-      "navTitle": {
-        "ar": "",
-        "en": ""
-      }
-    },
-    {
-      "id": "work",
-      "type": "work",
-      "enabled": true,
-      "title": {
-        "ar": "أعمالي",
-        "en": "My work"
-      },
-      "subtitle": {
-        "ar": "أفكار تتحول إلى تجارب رقمية.",
-        "en": "Ideas turned into digital experiences."
-      },
-      "columns": 2,
       "navTitle": {
         "ar": "",
         "en": ""

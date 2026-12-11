@@ -1,15 +1,15 @@
-# Mohamed Sabry — Creative Portfolio & Studio CMS
+# Mohamed Sabry — Portfolio
 
-Public site: https://mohamedsabry-web.github.io/
-Owner dashboard: https://mohamedsabry-web.github.io/admin.html
+The bilingual site runs directly on GitHub Pages from the root of main. No build step or external runtime dependency is required.
 
-Enable GitHub Pages under Settings → Pages → Deploy from a branch → main → /(root).
+## تعديل الموقع
 
-## Features
-- Four real-time projected 3D particle geometries, responsive layout, motion and reduced-motion support.
-- Visual section builder: add, duplicate, reorder, remove and hide sections; edit bilingual headings, layout and backgrounds; cards, text, gallery, stats, CTA, projects, services, about, contact.
-- Change colors, typography, spacing, radius, width and motion settings. Preview desktop and mobile drafts without publishing.
-- Public website does not link to GitHub. Contact details and actual project images are optional and require owner input; sample project graphics are labeled concept mockups.
+افتح admin.html من رابط الموقع. استخدم وضع المعاينة المحلية لتجربة النصوص والتصميم. للنشر عبر اللوحة استخدم مفتاح GitHub قصير الأجل مخصصًا لهذا المستودع بصلاحية Contents: Read and write. يبقى المفتاح في ذاكرة الصفحة حتى تسجيل الخروج أو إغلاقها. تحفظ اللوحة التعديلات في content.json.
 
-## Publish securely
-Create a short-lived fine-grained GitHub token limited to this repository with Contents: Read and write. Enter it only on your official HTTPS admin page. Never share it in chat or commit it. The token remains in page memory until logout or closing the page. The dashboard is a static interface; only GitHub-authorized users can save changes. Published content is public. Images can be compressed and embedded within a 700 KB total JSON size limit, or linked via HTTPS. No backend or arbitrary HTML editor is included.
+يمكن أيضًا فتح content.json على GitHub واستخدام Edit ثم Commit changes من حساب يملك صلاحية الكتابة. عدّل name وbio وservices وprojects وsections للغتين، وdesign للألوان والحركة. ارفع الصور إلى assets ثم استخدم مسارًا مثل ./assets/my-photo.webp في photo أو image. يحتفظ المشروع بالصورة الأصلية في assets/portrait.png. تحتوي index.html على تعريف مختصر وأعمال وروابط تواصل كبديل عند تعطل JavaScript. عند تغيير هويتك أو بيانات التواصل، حدّث أيضًا هذه النسخة الثابتة وبيانات المشاركة في رأس الصفحة.
+
+صور المشروعين رسوم توضيحية. يظهر زر زيارة المشروع عند إدخال رابط حقيقي. نموذج الاستفسار يجهز رسالة في البريد أو واتساب، ويدعم نسخها.
+
+## استعادة الإصدار السابق
+
+فرع backup-before-editorial-20261211 يحتفظ بالنسخة السابقة. من نسخة محلية محدثة من main استخدم git revert مع معرّف تعديل إعادة التصميم ثم git push origin main. راجع أي تعارضات مع تغييرات لاحقة قبل النشر.
