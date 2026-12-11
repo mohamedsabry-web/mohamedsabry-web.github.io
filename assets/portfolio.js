@@ -83,17 +83,17 @@ function theme() {
     d = dark
       ? {
           ...base,
-          background: "#f5f2e9",
-          surface: "#e9e7dc",
-          text: "#20231e",
-          muted: "#52584f",
-          accent: "#48662c",
-          secondary: "#79866c",
+          background: "#211819",
+          surface: "#322425",
+          text: "#fbf0e6",
+          muted: "#d5c0b8",
+          accent: "#ffa29c",
+          secondary: "#794241",
         }
       : base,
     s = document.documentElement.style;
   document.body.classList.toggle("dark", dark);
-  $("themeToggle").textContent = dark ? "☾" : "☀";
+  $("themeToggle").textContent = dark ? "☀" : "☾";
   $("themeToggle").hidden = base.themeToggle === false;
   $("heroTape").hidden = base.marquee === false;
   $("portraitArt").classList.toggle("round", base.portraitMode === "round");

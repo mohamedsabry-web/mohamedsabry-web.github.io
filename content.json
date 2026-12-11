@@ -105,12 +105,12 @@
     "tiktok": "https://www.tiktok.com/@mohamed_sabry92?is_from_webapp=1&sender_device=pc"
   },
   "design": {
-    "background": "#191b19",
-    "surface": "#242723",
-    "text": "#f4f1e8",
-    "muted": "#c1c3b8",
-    "accent": "#c1df94",
-    "secondary": "#a2af92",
+    "background": "#f5efe8",
+    "surface": "#efe6dc",
+    "text": "#271311",
+    "muted": "#705651",
+    "accent": "#b52332",
+    "secondary": "#e8a39b",
     "font": "serif",
     "width": 1260,
     "spacing": 76,
