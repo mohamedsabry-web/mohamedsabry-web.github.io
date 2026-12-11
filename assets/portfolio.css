@@ -863,3 +863,37 @@ dialog::backdrop {
   .hero-copy{padding:16px 0 14px;border-top:1px solid var(--line);}
   .hero .signature{font-size:1.12rem;max-width:38ch;padding-inline-end:52px;}
 }
+#heroExtra{margin-block-start:10px;font:normal 1rem/1.5 Arial,Tahoma,sans-serif;color:var(--muted)}
+#heroExtra:empty{display:none}
+#floatContact:not([hidden]){position:fixed;inset-inline-start:max(10px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));display:grid;place-items:center;width:44px;height:44px;border-radius:50%;text-decoration:none;background:var(--accent);color:var(--bg);z-index:3}
+.project-details{margin-top:12px;min-height:44px}
+section.center .sectionhead{text-align:center;display:grid;justify-items:center;justify-content:center}
+#status:not([hidden]){padding:15px;border:1px solid var(--line);margin-block:12px}
+.scene{position:absolute;inset:12% 4% 4%;color:var(--accent);pointer-events:none;opacity:.32}
+.scene i{position:absolute;inset:0;border:1px solid;border-radius:50%;transform:scaleX(.72)}
+.scene i:nth-child(2){transform:scaleX(.32)}
+.scene i:nth-child(3){transform:scaleY(.34)}
+[data-shape=wave] .scene i{border-radius:30% 70%;height:38%;top:36%}
+[data-shape=knot] .scene i{border-radius:30% 70% 60% 30%}
+[data-shape=torus] .scene{transform:scaleY(.55)}
+.stars:not(.no-scene) .scene{background:radial-gradient(circle,var(--accent) 1px,transparent 1.5px) 0 0/37px 41px}
+.no-scene .scene{display:none}
+body[data-ambient=off] .art,body[data-ambient=lines] .art{background:transparent}
+.art:before{opacity:var(--ambient-strength)}
+body[data-ambient=off] .art:before{display:none}
+#marquee{direction:ltr;gap:0}
+#marquee span{padding-inline:12px;white-space:nowrap}
+#marquee b{color:var(--accent)}
+@keyframes ribbonFlow{to{transform:translateX(-50%)}}
+@keyframes turnScene{to{rotate:16deg}}
+@media(prefers-reduced-motion:no-preference){
+.motion #marquee{animation:ribbonFlow var(--ambient-period,32s) linear infinite}
+.motion .scene{animation:turnScene var(--scene-period,24s) ease-in-out infinite alternate}
+.idle #marquee,.away .scene,.idle .scene,.motion .strip:hover #marquee{animation-play-state:paused}
+}
+#floatContact:focus-visible{outline-offset:2px}
+footer{padding-inline-start:42px}
+@media(min-width:1500px){
+#socialrail:not([hidden]){display:grid;position:fixed;inset-inline-start:10px;top:36%;gap:6px;z-index:2}
+#socialrail a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:50%;text-decoration:none}
+}

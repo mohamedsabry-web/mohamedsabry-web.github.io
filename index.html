@@ -28,8 +28,8 @@
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./assets/ms.svg" />
-    <link rel="stylesheet" href="./assets/portfolio.css" />
-    <script defer src="./assets/portfolio.js"></script>
+    <link rel="stylesheet" href="./assets/portfolio.css?v=3" />
+    <script defer src="./assets/portfolio.js?v=3"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -90,7 +90,7 @@
           </div>
         </div>
         <div class="art" id="portraitArt">
-          <span id="heroMark" hidden>MS.</span
+          <div class="scene" aria-hidden="true"><i></i><i></i><i></i></div><span id="heroMark" hidden>MS.</span
           ><img
             id="photo"
             src="./assets/portrait-900.webp"
@@ -107,7 +107,7 @@
         </div>
         <div class="signature">
           <span id="headline">I design a digital presence</span>
-          <span id="heroRight">that makes your brand stand out.</span>
+          <span id="heroRight">that makes your brand stand out.</span><p id="heroExtra"></p>
         </div>
         <a
           class="scroll"
@@ -118,7 +118,7 @@
         >
       </div>
       <div id="heroTape" hidden><span id="tapeWords"></span></div>
-      <div id="heroExtra" hidden></div>
+      
       <div class="strip" id="strip" hidden><div id="marquee"></div></div>
       <div id="sections">
         <section id="block-0">
@@ -150,7 +150,7 @@
     <dialog id="projectModal" aria-labelledby="modalTitle">
       <div id="modalBody"></div>
     </dialog>
-    <a id="floatContact" hidden></a
+    <a id="floatContact" hidden>✉</a
     ><button id="floatTop" hidden aria-label="Back to top">↑</button>
   </body>
 </html>

@@ -83,12 +83,12 @@ function theme() {
     d = dark
       ? {
           ...base,
-          background: "#211819",
-          surface: "#322425",
-          text: "#fbf0e6",
-          muted: "#d5c0b8",
-          accent: "#ffa29c",
-          secondary: "#794241",
+          background: "#1d1314",
+          surface: "#2c1b1d",
+          text: "#f9eee5",
+          muted: "#d2b4aa",
+          accent: "#e35a62",
+          secondary: "#f49a8d",
         }
       : base,
     s = document.documentElement.style;
@@ -140,13 +140,18 @@ function theme() {
   );
   $("strip").hidden = d.marquee === false;
   $("hero").hidden = d.hero === false;
-  window.setPortfolioScene?.({
-    ...d,
-    accent: color(d.accent, "#a9a0ff"),
-    secondary: color(d.secondary, "#53e5ff"),
-    motion: d.motion !== false,
-    speed: clamp(base.backgroundSpeed, 0.25, 2, 0.8),
-  });
+  const portrait = $("portraitArt");
+  portrait.dataset.shape = base.shape || "sphere";
+  portrait.classList.toggle("stars", base.stars === true);
+  portrait.style.setProperty(
+    "--scene-period",
+    16 / clamp(base.speed, 0.2, 2, 0.65) + "s",
+  );
+  $("themeToggle").setAttribute(
+    "aria-label",
+    dark ? tr("الوضع الفاتح", "Light theme") : tr("الوضع الداكن", "Dark theme"),
+  );
+  $("themeToggle").setAttribute("aria-pressed", String(dark));
 }
 function socials() {
   const l = [];
@@ -230,6 +235,13 @@ function project(p) {
   );
   zoom.append(v);
   zoom.onclick = () => openProject(p, v);
+  const details = el(
+    "button",
+    "project-details",
+    tr("تفاصيل المشروع", "Project details"),
+  );
+  details.onclick = () => openProject(p, v);
+  d.append(details);
   card.append(zoom, d);
   return card;
 }
@@ -627,6 +639,7 @@ function renderFooter(sections, contact) {
   shell.append(c, cols);
   $("floatContact").hidden = !contact;
   $("floatContact").href = contact || "#top";
+  $("floatContact").setAttribute("aria-label", t[lang].contact);
 }
 function bindTilt() {}
 function scrollState() {
@@ -770,11 +783,11 @@ function animateCounters() {
     !("IntersectionObserver" in window)
   )
     return;
-  const io = new IntersectionObserver(
+  observer = new IntersectionObserver(
     (entries) =>
       entries.forEach((e) => {
         if (!e.isIntersecting) return;
-        io.unobserve(e.target);
+        observer.unobserve(e.target);
         const n = Number(e.target.dataset.count) || 0,
           start = performance.now();
         function step(t) {
@@ -789,10 +802,11 @@ function animateCounters() {
       }),
     { threshold: 0.4 },
   );
-  document.querySelectorAll("[data-count]").forEach((n) => io.observe(n));
+  document.querySelectorAll("[data-count]").forEach((n) => observer.observe(n));
 }
 function animation() {
   observer?.disconnect();
+  animateCounters();
 }
 function render() {
   if (!data) return;
@@ -818,8 +832,7 @@ function render() {
       el("span", "em", split.slice(n).join(" ")),
     );
   } else $("heroRight").textContent = right;
-  $("heroExtra").textContent =
-    val(data.design?.heroExtra) || val(data.headline);
+  $("heroExtra").textContent = val(data.design?.heroExtra);
   const logo = media(data.logo, "MS");
   $("logo").replaceChildren(logo || document.createTextNode("MS"));
   const cv = url(data.cv);
@@ -944,12 +957,21 @@ $("themeToggle").onclick = () => {
   if (data) theme();
 };
 $("lang").onclick = () => {
+  const form = document.querySelector(".contactform");
+  const draft = form ? new FormData(form) : null;
+  const serviceIndex = form?.elements.service.selectedIndex;
   lang = lang === "ar" ? "en" : "ar";
   languageSaved = true;
   try {
     localStorage.setItem("portfolio-lang", lang);
   } catch {}
   render();
+  const updated = document.querySelector(".contactform");
+  if (updated && draft) {
+    for (const key of ["name", "email", "message", "method"])
+      updated.elements[key].value = draft.get(key) || "";
+    updated.elements.service.selectedIndex = serviceIndex;
+  }
 };
 $("floatTop").onclick = () =>
   window.scrollTo({
@@ -992,7 +1014,7 @@ function finishIntro() {
   introStarted = true;
   const settings = data.design || {};
   const duration = Math.min(
-    matchMedia("(max-width:720px)").matches ? 850 : 1800,
+    matchMedia("(max-width:720px)").matches ? 850 : 4000,
     clamp(settings.introDuration, 0, 4, 2) * 1000,
   );
   if (
@@ -1014,6 +1036,7 @@ function finishIntro() {
   };
   $("skip").textContent = tr("تخطَّ", "Skip");
   $("skip").onclick = close;
+  intro.style.animationDuration = duration + "ms";
   intro.hidden = false;
   setTimeout(close, duration);
 }
@@ -1028,6 +1051,13 @@ menu.onclick = () => {
   $("nav").classList.toggle("open", open);
 };
 $("nav").addEventListener("click", closeMenu);
+document.addEventListener("pointerdown", (e) => {
+  if (!e.target.closest(".header")) closeMenu();
+});
+matchMedia("(max-width:720px)").addEventListener("change", closeMenu);
+$("projectModal").addEventListener("click", (e) => {
+  if (e.target === $("projectModal")) $("projectModal").close();
+});
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
     closeMenu();
@@ -1054,19 +1084,39 @@ if (preview)
     data = e.data.content;
     render();
   });
-const controller = new AbortController();
-const deadline = setTimeout(() => controller.abort(), 4500);
-fetch("./content.json", { cache: "no-cache", signal: controller.signal })
-  .then((r) => {
-    if (!r.ok) throw Error();
-    return r.json();
+async function loadContent() {
+  const controller = new AbortController();
+  const deadline = setTimeout(() => controller.abort(), 4500);
+  return fetch("./content.json", {
+    cache: "no-cache",
+    signal: controller.signal,
   })
-  .then((d) => {
-    if (!received) {
-      if (!d?.name || !Array.isArray(d.sections)) throw Error();
-      data = d;
-      render();
-    }
-  })
-  .catch(() => finishIntro())
-  .finally(() => clearTimeout(deadline));
+    .then((r) => {
+      if (!r.ok) throw Error();
+      return r.json();
+    })
+    .then((d) => {
+      if (!received) {
+        if (!d?.name || !Array.isArray(d.sections)) throw Error();
+        data = d;
+        render();
+      }
+    })
+    .catch(() => {
+      if (received) return;
+      const retry = el("button", "retry", "إعادة المحاولة / Retry");
+      retry.onclick = () => {
+        retry.disabled = true;
+        loadContent();
+      };
+      $("status").replaceChildren(
+        document.createTextNode(
+          "تعذّر تحميل كل الأقسام. / Some sections could not load. ",
+        ),
+        retry,
+      );
+      $("status").hidden = false;
+    })
+    .finally(() => clearTimeout(deadline));
+}
+loadContent();

@@ -121,7 +121,7 @@
     "shape": "sphere",
     "stars": false,
     "hero": true,
-    "marquee": false,
+    "marquee": true,
     "themeToggle": true,
     "introEnabled": true,
     "introDuration": 4,
@@ -326,7 +326,7 @@
     {
       "id": "brands",
       "type": "brands",
-      "enabled": false,
+      "enabled": true,
       "nav": false,
       "title": {
         "ar": "مشاريع وعلامات عملت عليها",
@@ -382,7 +382,7 @@
     {
       "id": "metrics",
       "type": "metrics",
-      "enabled": false,
+      "enabled": true,
       "nav": false,
       "title": {
         "ar": "بالأرقام",
