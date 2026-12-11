@@ -897,3 +897,29 @@ footer{padding-inline-start:42px}
 #socialrail:not([hidden]){display:grid;position:fixed;inset-inline-start:10px;top:36%;gap:6px;z-index:2}
 #socialrail a{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:50%;text-decoration:none}
 }
+
+/* Short entrance effects keep reading and touch navigation available. */
+@keyframes section-arrival {
+  from { opacity: .72; transform: translateY(7px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .motion .sectionhead.enter, .motion .name-enter {
+    animation: section-arrival 360ms ease-out both;
+  }
+}
+.motion .strip:not(.in-view) #marquee { animation-play-state: paused; }
+@media (max-width: 720px) {
+  .hero-copy .actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .hero-copy .btn { min-height: 46px; padding-inline: 8px; text-align: center; }
+  .hero .signature { max-width: 100%; }
+  .sectionhead .sub { max-width:45ch; }
+  .projects .details { padding-block: 14px 22px; }
+  .process .grid { gap:0; }
+  .process .tile { position:relative; padding:0 16px 10px; border-inline-start:1px solid var(--line); }
+  .process .tile::before { content:""; position:absolute; inset-inline-start:-4px; top:24px; width:7px; height:7px; border-radius:50%; background:var(--accent); }
+  .toolcard { display:flex; gap:10px; align-items:center; }
+  .toolmark { font-size:1.5rem; }
+  .contactform :is(input,textarea,select) { font-size:16px; }
+  .motion .scene { animation-iteration-count:1; animation-duration:1.2s; }
+}

@@ -124,7 +124,7 @@
     "marquee": true,
     "themeToggle": true,
     "introEnabled": true,
-    "introDuration": 4,
+    "introDuration": 0.9,
     "defaultLanguage": "en",
     "showScene": true,
     "backgroundMotion": "aurora",
@@ -167,23 +167,6 @@
       }
     },
     {
-      "id": "about",
-      "type": "about",
-      "enabled": true,
-      "title": {
-        "ar": "من أنا؟",
-        "en": "Who am I?"
-      },
-      "subtitle": {
-        "ar": "",
-        "en": ""
-      },
-      "navTitle": {
-        "ar": "",
-        "en": ""
-      }
-    },
-    {
       "id": "services",
       "type": "services",
       "enabled": true,
@@ -196,67 +179,6 @@
         "en": "Design and development, with attention to detail."
       },
       "columns": 4,
-      "navTitle": {
-        "ar": "",
-        "en": ""
-      }
-    },
-    {
-      "id": "tools",
-      "type": "tools",
-      "enabled": true,
-      "nav": false,
-      "title": {
-        "ar": "الأدوات التي أعمل بها",
-        "en": "Tools I work with"
-      },
-      "subtitle": {
-        "ar": "",
-        "en": ""
-      },
-      "columns": 5,
-      "items": [
-        {
-          "title": {
-            "ar": "Shopify",
-            "en": "Shopify"
-          },
-          "value": "S",
-          "image": ""
-        },
-        {
-          "title": {
-            "ar": "Easy Orders",
-            "en": "Easy Orders"
-          },
-          "value": "EO",
-          "image": ""
-        },
-        {
-          "title": {
-            "ar": "Liquid",
-            "en": "Liquid"
-          },
-          "value": "LQ",
-          "image": ""
-        },
-        {
-          "title": {
-            "ar": "HTML & CSS",
-            "en": "HTML & CSS"
-          },
-          "value": "<>",
-          "image": ""
-        },
-        {
-          "title": {
-            "ar": "JavaScript",
-            "en": "JavaScript"
-          },
-          "value": "JS",
-          "image": ""
-        }
-      ],
       "navTitle": {
         "ar": "",
         "en": ""
@@ -324,6 +246,84 @@
       }
     },
     {
+      "id": "about",
+      "type": "about",
+      "enabled": true,
+      "title": {
+        "ar": "من أنا؟",
+        "en": "Who am I?"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "tools",
+      "type": "tools",
+      "enabled": true,
+      "nav": false,
+      "title": {
+        "ar": "الأدوات التي أعمل بها",
+        "en": "Tools I work with"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "columns": 5,
+      "items": [
+        {
+          "title": {
+            "ar": "Shopify",
+            "en": "Shopify"
+          },
+          "value": "S",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "Easy Orders",
+            "en": "Easy Orders"
+          },
+          "value": "EO",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "Liquid",
+            "en": "Liquid"
+          },
+          "value": "LQ",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "HTML & CSS",
+            "en": "HTML & CSS"
+          },
+          "value": "<>",
+          "image": ""
+        },
+        {
+          "title": {
+            "ar": "JavaScript",
+            "en": "JavaScript"
+          },
+          "value": "JS",
+          "image": ""
+        }
+      ],
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
       "id": "brands",
       "type": "brands",
       "enabled": true,
@@ -360,6 +360,25 @@
       }
     },
     {
+      "id": "metrics",
+      "type": "metrics",
+      "enabled": true,
+      "nav": false,
+      "title": {
+        "ar": "بالأرقام",
+        "en": "In numbers"
+      },
+      "subtitle": {
+        "ar": "",
+        "en": ""
+      },
+      "columns": 3,
+      "navTitle": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
       "id": "clients",
       "type": "clients",
       "enabled": false,
@@ -374,25 +393,6 @@
       },
       "columns": 5,
       "items": [],
-      "navTitle": {
-        "ar": "",
-        "en": ""
-      }
-    },
-    {
-      "id": "metrics",
-      "type": "metrics",
-      "enabled": true,
-      "nav": false,
-      "title": {
-        "ar": "بالأرقام",
-        "en": "In numbers"
-      },
-      "subtitle": {
-        "ar": "",
-        "en": ""
-      },
-      "columns": 3,
       "navTitle": {
         "ar": "",
         "en": ""
